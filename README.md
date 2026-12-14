@@ -27,15 +27,19 @@ I enjoy building practical applications, exploring system architecture, and cont
 
 **Languages**
 
-Python · JavaScript · TypeScript · Rust
+Python · JavaScript · TypeScript · Rust · Html5 · CSS
 
 **Backend & Database**
 
 FastAPI · SQLite
 
+**Framework**
+
+Bootstrap5 · TailWindCSS · Nodejs
+
 **Development Tools**
 
-Git · GitHub · VS Code · Linux
+Git · GitHub · VS Code · Linux · Windows
 
 ### 🚀 Featured Project
 
