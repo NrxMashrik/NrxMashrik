@@ -1,16 +1,63 @@
-## Hi there 👋
+# Mashrikul Islam 👋
 
-<!--
-**NrxMashrik/NrxMashrik** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Software Engineering × Cybersecurity
 
-Here are some ideas to get you started:
+I'm a computing student passionate about software engineering, cybersecurity, and understanding how technology works beneath the surface.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy building practical applications, exploring system architecture, and continuously developing my technical skills.
+
+### 👨‍💻 About Me
+
+- 🎓 Computing Student
+- 💻 Interested in Software Engineering and Application Architecture
+- 🔐 Aspiring Cybersecurity Professional
+- 🦀 Exploring Rust and WebAssembly
+- 🐍 Developing with Python and FastAPI
+- 🌐 Learning TypeScript and Modern Web Technologies
+
+### 🎯 Current Focus
+
+- Networking and Linux fundamentals
+- Cybersecurity foundations
+- Python and software development
+- Rust-powered application engineering
+- Secure software architecture
+
+### 🛠️ Technologies & Tools
+
+**Languages**
+
+Python · JavaScript · TypeScript · Rust
+
+**Backend & Database**
+
+FastAPI · SQLite
+
+**Development Tools**
+
+Git · GitHub · VS Code · Linux
+
+### 🚀 Featured Project
+
+**MashNote**
+
+A personal note-taking application evolving into a modular digital writing and ink platform.
+
+- Rust-powered Ink Engine
+- WebAssembly integration
+- TypeScript frontend orchestration
+- Python backend
+- SQLite persistence
+
+[Explore MashNote](https://github.com/NrxMashrik/MashNote)
+
+### 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=NrxMashrik&show_icons=true&hide_border=true&theme=default)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=NrxMashrik&layout=compact&hide_border=true&theme=default)
+
+---
+
+*Learn continuously. Build thoughtfully. Engineer responsibly.*
+
