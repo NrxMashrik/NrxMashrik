@@ -55,11 +55,7 @@ A personal note-taking application evolving into a modular digital writing and i
 
 [Explore MashNote](https://github.com/NrxMashrik/MashNote)
 
-### 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=NrxMashrik&show_icons=true&hide_border=true&theme=default)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=NrxMashrik&layout=compact&hide_border=true&theme=default)
 
 ---
 
